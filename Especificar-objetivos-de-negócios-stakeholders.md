@@ -1,1 +1,12 @@
-Welcome to the asunifeso_douglas wiki!
+### Objetivo de negócios
+
+Melhorar o acesso ao acervo da biblioteca.
+
+### stakeholder
+* Docente
+* Discentes
+* Funcionário
+* Regresso
+* Usuário externo
+* Arquiteto
+
